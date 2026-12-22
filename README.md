@@ -1,4 +1,4 @@
-<img align='right' src="https://github.com/juliaramosguedes/juliaramosguedes/blob/main/assets/linkedin-profile-clt.png?raw=true" width="100%">
+<img align='right' src="https://github.com/juliaramosguedes/juliaramosguedes/blob/main/assets/linkedin-banner1.png?raw=true" width="100%">
 &nbsp;
 
 Product engineer building payment systems end-to-end — from ambiguous regulatory problems to production systems merchants and operators rely on daily.
