@@ -11,16 +11,8 @@ The operator side matters as much as the API. I plan backoffice screens, flows, 
  
 Designated technical owner for AI adoption across NuPay. Led a small team through strategy and execution that brought the business unit to 100% adoption. 
 
-Built an AI-augmented engineering methodology to cut context loss and rework, raise delivery speed, quality, and safety — grew it from personal practice into a plugin now available company-wide, presented at Nubank's all-hands. 
+Nubank AI Medalist. Built an AI-augmented engineering methodology to cut context loss and rework, raise delivery speed, quality, and safety — grew it from personal practice into a plugin now available company-wide, presented at Nubank's all-hands. 
 
-More recently, took on observability as a parallel role: rebuilding alerting and practices so on-call runs with less noise, more clarity.
+More recently, took on the same ownership for observability, BU-wide. Led the team that raised stability from 3.56 to 4.98/5 in under two months, cutting alert noise and making services more reliable.
  
 I mentor engineers directly. Coached a teammate weekly for two months — clean architecture, DDD, TDD, debugging — she landed an internal transition into a software engineering role.
- 
-Before software: over a decade managing restaurant operations. What stayed with me is a trait, not a task — always finding what runs faster, safer, better, and building the process to get there. Same instinct drives how I work today.
-
-<h2>Contact</h2>
-<p>If you're looking for a dedicated and passionate software engineer, checkout my profile and send me a message! I would love to help your company grow.</p>
-
-[![Linkedin: /juliaramosguedes](https://img.shields.io/badge/-Linkedin-gray?style=flat-square&logo=Linked-in&logoColor=white&link=https://www.linkedin.com/in/juliaramosguedes/)](https://www.linkedin.com/in/juliaramosguedes/)
-
